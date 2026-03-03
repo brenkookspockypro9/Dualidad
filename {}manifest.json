@@ -1,0 +1,21 @@
+{
+  "name": "Ocea-no",
+  "short_name": "Ocea",
+  "start_url": "index.html",
+  "display": "fullscreen",
+  "background_color": "#0E90AD",
+  "theme_color": "#0485A2",
+  "orientation": "landscape",
+  "icons": [
+    {
+      "src": "cangre.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "manti.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
